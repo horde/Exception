@@ -32,9 +32,14 @@ use PEAR_Error;
  * @copyright 2026 Horde LLC
  * @license   http://www.horde.org/licenses/lgpl21 LGPL-2.1
  * @package   Exception
+ * The global \PEAR class in compat/ extends this class. It is not named
+ * Horde\Exception\PEAR: PHP class names are case-insensitive, so that name
+ * would be the same class as Horde\Exception\Pear, and src/PEAR.php would
+ * be the same file as src/Pear.php on case-insensitive filesystems.
+ *
  * @deprecated This class exists only for backwards compatibility. Use native PHP Exceptions instead.
  */
-class PEAR
+class PearCompat
 {
     /**
      * Raise a PEAR_Error.

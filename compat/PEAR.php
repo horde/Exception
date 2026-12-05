@@ -20,6 +20,6 @@
 /**
  * Global PEAR class for backwards compatibility.
  *
- * Extends Horde\Exception\PEAR which will be autoloaded by PSR-4.
+ * Extends Horde\Exception\PearCompat which will be autoloaded by PSR-4.
  */
-class PEAR extends Horde\Exception\PEAR {}
+class PEAR extends Horde\Exception\PearCompat {}
