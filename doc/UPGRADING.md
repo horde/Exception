@@ -236,6 +236,11 @@ catch (HordeThrowable $e) { }
 
 ## Version History
 
+- **3.2.0** (unreleased): The PEAR shim class `Horde\Exception\PEAR` is now
+  `Horde\Exception\PearCompat`. The old name was the same PHP class as
+  `Horde\Exception\Pear` (class names are case-insensitive), and
+  `src/PEAR.php` collided with `src/Pear.php` on case-insensitive
+  filesystems. The global `PEAR` class is unchanged.
 - **3.0.0-beta4** (2026-03): Added missing base SPL exceptions
 - **3.0.0-beta3** (2026-03): Fixed PEAR compatibility autoload
 - **3.0.0-beta2** (2026-03): PEAR shim refactoring
